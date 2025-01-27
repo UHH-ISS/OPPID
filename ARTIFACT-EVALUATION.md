@@ -12,6 +12,14 @@ This artifact includes benchmarks of a prototype OPPID protocol implementation, 
 ### Security/Privacy Issues and Ethical Concerns (All Badges)
 The artifact poses no risks to the security or privacy of the reviewer's machine and raises no ethical concerns.
 
+### Accessibility
+The `artifact-review` tag marks the version of the repository that was used for the **PETS 2025 artifact evaluation**.
+
+To view the exact version evaluated:
+```shell
+git checkout artifact-review
+```
+
 ## Basic Requirements (Only for Functional and Reproduced Badges)
 
 - **Go Programming Language**: Version 1.23 or later.
