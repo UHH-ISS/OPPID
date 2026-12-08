@@ -1,0 +1,33 @@
+goos: darwin
+goarch: arm64
+pkg: OPPID-artifacts/benchmark
+cpu: Apple M4 Pro
+BenchmarkOPPIDRegister-14    	    3590	    335757 ns/op	         0.3357 ms/op	    1648 B/op	      33 allocs/op
+BenchmarkOPPIDInit-14        	    1762	    683395 ns/op	         0.6833 ms/op	    3489 B/op	      71 allocs/op
+BenchmarkOPPIDRequest-14     	     380	   3177462 ns/op	         3.176 ms/op	   15476 B/op	     199 allocs/op
+BenchmarkOPPIDResponse-14    	     240	   5041639 ns/op	         5.037 ms/op	   16172 B/op	     146 allocs/op
+BenchmarkOPPIDFinalize-14    	    1220	    874703 ns/op	         0.8746 ms/op	    6130 B/op	      78 allocs/op
+BenchmarkOPPIDVerify-14      	    1368	    870125 ns/op	         0.8699 ms/op	    6129 B/op	      78 allocs/op
+PASS
+ok  	OPPID-artifacts/benchmark	9.530s
+goos: darwin
+goarch: arm64
+pkg: OPPID-artifacts/benchmark/other
+cpu: Apple M4 Pro
+BenchmarkAIFZKPRegister-14      	    3606	    341184 ns/op	         0.3411 ms/op	    1649 B/op	      33 allocs/op
+BenchmarkAIFZKPInit-14          	    2666	    455091 ns/op	         0.4550 ms/op	    1584 B/op	      31 allocs/op
+BenchmarkAIFZKPRequest-14       	     405	   2949432 ns/op	         2.948 ms/op	   13453 B/op	     164 allocs/op
+BenchmarkAIFZKPResponse-14      	     256	   4672109 ns/op	         4.672 ms/op	   11774 B/op	      78 allocs/op
+BenchmarkAIFZKPFinalize-14      	    2764	    432526 ns/op	         0.4323 ms/op	    3271 B/op	      36 allocs/op
+BenchmarkAIFZKPVerify-14        	    2740	    431999 ns/op	         0.4318 ms/op	    3271 B/op	      36 allocs/op
+BenchmarkOIDCResponse-14        	    1690	    704562 ns/op	         0.7041 ms/op	     640 B/op	       4 allocs/op
+BenchmarkOIDCVerify-14          	   56913	     21108 ns/op	         0.02110 ms/op	    1440 B/op	      10 allocs/op
+BenchmarkPPOIDCInit-14          	       1	1133920458 ns/op	      1133 ms/op	1028102696 B/op	 1780707 allocs/op
+BenchmarkPPOIDCResponse-14      	     464	   2669168 ns/op	         2.668 ms/op	  118665 B/op	     976 allocs/op
+BenchmarkPPOIDCVerify-14        	   54643	     21872 ns/op	         0.02187 ms/op	    1632 B/op	      13 allocs/op
+BenchmarkUPPRESSOInit-14        	    5476	    220589 ns/op	         0.2107 ms/op	    2477 B/op	      27 allocs/op
+BenchmarkUPPRESSORequest-14     	    6469	    177777 ns/op	         0.1747 ms/op	     215 B/op	       2 allocs/op
+BenchmarkUPPRESSOResponse-14    	    1147	    941155 ns/op	         0.9154 ms/op	    1926 B/op	      16 allocs/op
+BenchmarkUPPRESSOVerify-14      	    4578	    242684 ns/op	         0.2289 ms/op	    2637 B/op	      21 allocs/op
+PASS
+ok  	OPPID-artifacts/benchmark/other	190.892s
